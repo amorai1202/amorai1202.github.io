@@ -7,6 +7,8 @@ dropdown: true
 children:
   - title: photography
     permalink: /photography/
+  - title: projects
+    permalink: /projects/
   - title: writing
     permalink: https://substack.com/@amorai/notes
   - title: type 2 fun

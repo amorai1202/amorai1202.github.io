@@ -25,9 +25,13 @@ latest_posts:
 ---
 <div style="margin-top: 2rem;"></div>
 
-Hello! I'm a PhD student in the [Institute for Data, Systems, and Society (IDSS)](https://idss.mit.edu/) at Massachusetts Institute of Technology and a researcher in the MIT Sports Lab. Prior to MIT, I was an [IRiSS](https://iriss.stanford.edu/about/welcome-stanford-institute-research-social-sciences) predoctoral researcher with the [Immigration Policy Lab](https://immigrationlab.org/) and Stanford’s Department of Political Science. There, I worked with [Jens Hainmueller](https://j-hai.github.io/) and contributed to the research and end-to-end development of [GeoMatch](https://immigrationlab.org/geomatch/): a machine learning algorithm that matches *people* to *places* where they are most likely to thrive.
+Hello! I'm a PhD student in the [Institute for Data, Systems, and Society (IDSS)](https://idss.mit.edu/) at Massachusetts Institute of Technology and a researcher in the [MIT Sports Lab](https://sportslab.mit.edu). 
 
-My research interests lie at the intersection of behavioral science, data science, and decision-making. Previously, I was a part of the [Data-Driven-Diversity Lab](https://www.d3lab.org/) and worked as a data scientist for a professional sports team.
+My research lies at the intersection of behavioral science, data science, and decision-making. I’m broadly interested in how computational methods can uncover patterns in discretionary human judgment and guide the design of intelligent systems that complement human expertise. Currently, I'm exploring these interests in the context of sports, working with FIFA to evaluate emerging technologies and develop algorithmic decision-support tools for football officiating.
+
+Prior to MIT, I was an [IRiSS](https://iriss.stanford.edu/about/welcome-stanford-institute-research-social-sciences) predoctoral researcher with the [Immigration Policy Lab](https://immigrationlab.org/) and Stanford’s Department of Political Science. I worked with [Jens Hainmueller](https://j-hai.github.io/) and contributed to the research and end-to-end development of [GeoMatch](https://immigrationlab.org/geomatch/): a machine learning algorithm that matches *people* to *places* where they are most likely to thrive. 
+
+Previously, I was a part of the [Data-Driven-Diversity Lab](https://www.d3lab.org/) and worked as a data scientist for a professional sports team.
 
 
 
