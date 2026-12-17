@@ -23,13 +23,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "sports data playground",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
         },{id: "nav-resources",
           title: "resources",
           description: "useful links &amp; notes",
@@ -43,6 +36,13 @@ ninja.data = [{
               section: "Dropdown",
               handler: () => {
                 window.location.href = "/photography/";
+              },
+            },{id: "dropdown-projects",
+              title: "projects",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/projects/";
               },
             },{id: "dropdown-writing",
               title: "writing",
@@ -89,11 +89,6 @@ ninja.data = [{
           description: "with Mykalyster Homberg &amp; Andrew Noecker",
           section: "Projects",handler: () => {
               window.location.href = "/projects/wnba_archetypes/";
-            },},{id: "projects-wnba-snowflake-shot-charts",
-          title: 'WNBA Snowflake Shot Charts',
-          description: "coming soon!",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/wnba_snowflake/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
